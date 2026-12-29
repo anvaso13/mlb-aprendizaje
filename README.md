@@ -3,6 +3,8 @@
 Extrae los juegos de la API pública de la MLB, los organiza en tres capas
 con SQL y comprueba los resultados contra la tabla oficial.
 
+![Los White Sox ganaron 11 juegos menos de lo esperado](imagenes/white-sox.png)
+
 ## Qué encontré en la temporada 2025
 - **White Sox:** ganaron 60 juegos cuando se esperaban unos 71.
   Perdieron 36 de los 51 que se decidieron por una carrera.
